@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-root="." data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>松服 SongServer M — Minecraft 1.21.1 NeoForge 模組伺服器</title>
+  <meta name="description" content="松服（SongServer M）是一個以 Create 機械動力、鐵道紀行、CEE 電力工程與 20 章 FTB Quests 任務書為核心的 Minecraft 1.21.1 NeoForge 模組伺服器。" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <img src="assets/img/hero-banner.jpg" alt="松服松林鐵道風景主視覺" class="hero-bg" />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-title-group">
+          <h1 class="hero-title" id="hero-title">松服</h1>
+          <div class="hero-subtitle-brand" id="hero-subtitle">SongServer M</div>
+        </div>
+        <p class="hero-desc" id="hero-desc">機械動力、鐵道紀行與無限可能 — 輕鬆自在的模組生存世界</p>
+        <div class="hero-actions">
+          <a href="#join" class="mc-btn mc-btn-primary">加入伺服器</a>
+          <a href="newbie/" class="mc-btn mc-btn-light">新手教學</a>
+        </div>
+      </div>
+      <a href="#about" class="hero-scroll" aria-label="向下捲動了解更多">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <!-- About Us -->
+    <section class="section section-white" id="about">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">ABOUT US</div>
+          <h2 class="section-title">關於松服</h2>
+          <div class="section-bar"></div>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy" id="about-copy"></div>
+          <div class="about-media">
+            <div class="about-media-backdrop"></div>
+            <div class="about-media-frame">
+              <img id="about-img" src="assets/img/about-showcase.jpg" alt="松服中央車站廣場" loading="lazy" />
+              <div class="about-media-caption" id="about-caption">松服中央車站與松林廣場</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Join (Floating IP) -->
+    <section class="section section-tint" id="join">
+      <div class="join-glow-a"></div>
+      <div class="join-glow-b"></div>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">HOW TO JOIN</div>
+          <h2 class="section-title">如何加入</h2>
+          <p class="section-subtitle">松服採用浮動 IP 連線，請搭配松服M 整合包進入遊戲</p>
+          <div class="section-bar"></div>
+        </div>
+        <div class="join-card" id="join-card-mount"></div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section section-white" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">SERVER FEATURES</div>
+          <h2 class="section-title">特色系統</h2>
+          <p class="section-subtitle">豐富但不失秩序的模組生態，從入門到大型工程都能找到樂趣</p>
+          <div class="section-bar"></div>
+        </div>
+        <div class="features-grid" id="features-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dark Guide / Wiki Directory -->
+    <section class="section section-dark" id="guide">
+      <div class="container">
+        <div class="guide-top">
+          <div>
+            <div class="section-eyebrow">WIKI &amp; GUIDES</div>
+            <h2 class="section-title">新手指南與百科</h2>
+            <p class="section-subtitle">初次來到松服？這裡整理了所有你需要的安裝、規則、任務與系統文件。</p>
+          </div>
+          <a href="newbie/" class="guide-all-link">
+            <span>查看完整百科</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="guide-grid" id="guide-grid"></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section-white" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">GALLERY</div>
+          <h2 class="section-title">松服風景</h2>
+          <p class="section-subtitle">我們在松林山谷與鐵道沿線留下的足跡（點擊圖片可放大檢視）</p>
+          <div class="section-bar"></div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Quick Links Strip -->
+    <section class="section section-slate" aria-label="快速導覽">
+      <div class="container">
+        <div class="quick-grid" id="quick-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

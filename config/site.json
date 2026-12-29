@@ -1,0 +1,249 @@
+{
+  "site": {
+    "name": "松服",
+    "subtitle": "SongServer M",
+    "tagline": "機械動力、鐵道紀行與無限可能 — 輕鬆自在的模組生存世界",
+    "description": "松服（SongServer M）是一個以 Create 機械動力、鐵道交通、電力工程與社群協作為核心的 Minecraft 1.21.1 NeoForge 模組伺服器。",
+    "repo": "gary14242/song-server-modded",
+    "branch": "main",
+    "modpackRepo": "https://github.com/gary14242/song-server-M",
+    "discordUrl": "https://discord.gg/請替換為你的Discord邀請碼",
+    "discordLabel": "加入 Discord",
+    "copyright": "© 2026 松服 SongServer. Not affiliated with Mojang Studios."
+  },
+  "server": {
+    "ipType": "floating",
+    "ipBadge": "浮動 IP",
+    "ip": "請至 Discord 公告區查詢最新 IP",
+    "ipCopyable": false,
+    "ipUpdatedAt": "依主機重啟變動",
+    "ipHint": "本伺服器採用浮動 IP，連線位址會不定期更新。管理員更新 IP 時，只需修改 config/site.json 中的 server.ip 並將 ipCopyable 設為 true，全站即可同步顯示並開放一鍵複製。",
+    "version": "1.21.1",
+    "versionDetail": "NeoForge 21.1.268・Java 21・整合包 v2.19",
+    "mode": "Modded Survival",
+    "modeDetail": "正版驗證・150 模組・完整繁體中文化"
+  },
+  "nav": [
+    { "label": "關於", "href": "index.html#about" },
+    { "label": "加入", "href": "index.html#join" },
+    { "label": "特色", "href": "features/" },
+    { "label": "任務書", "href": "quests/" },
+    { "label": "規則", "href": "rules/" },
+    { "label": "更新日誌", "href": "changelog/" }
+  ],
+  "about": {
+    "eyebrow": "ABOUT US",
+    "title": "關於松服",
+    "paragraphs": [
+      "松服是一個專注於機械工藝、鐵道建設與社群共創的 Minecraft 1.21.1 NeoForge 模組伺服器。我們以 Create 機械動力為起點，串聯起電力工程、重工業、數位儲存、殖民地建設與豐富飲食文化。",
+      "無論你是熱愛鋪設跨海鐵道與自訂車站語音的鐵道迷、專注打造自動化產線的工程師，或是只想在松林山谷間靜靜蓋房子的建築師，這裡都有 20 章 284 題引導任務陪你從零出發，安心享受純粹的模組生存樂趣。"
+    ],
+    "badges": [
+      { "icon": "cpu", "color": "brand", "text": "1.21.1 NeoForge 整合包" },
+      { "icon": "refresh", "color": "emerald", "text": "Packwiz 自動同步更新" },
+      { "icon": "book", "color": "amber", "text": "20 章 284 題引導任務" },
+      { "icon": "shield", "color": "rose", "text": "正版驗證・無 P2W 公平環境" }
+    ],
+    "image": "assets/img/about-showcase.jpg",
+    "imageAlt": "松服中央車站廣場",
+    "imageCaption": "松服中央車站與松林廣場"
+  },
+  "features": [
+    {
+      "icon": "train",
+      "title": "松鐵與列車語音報站",
+      "description": "內建松服修改版 Create: Station Voices 與 VVVF 電車音效，支援中／日／英多語 TTS 月台與車內播音，並收錄台灣、日本、香港鐵道音效與自訂 Jingle。"
+    },
+    {
+      "icon": "scroll",
+      "title": "FTB Quests 完整任務書",
+      "description": "精心編排 20 章、284 個任務與 568 項獎勵。從 Create 入門、CEE 35 課電力教學到總工程師畢業考，另有鐵道、建築、核能與植物魔法等選修路線。"
+    },
+    {
+      "icon": "zap",
+      "title": "電力工程與重工業科技",
+      "description": "整合 Create: Electro Energetics（CEE）、Immersive Engineering 石油煉製與 Mekanism 能源系統，體驗從發電機、變壓器到自動化工廠的完整工程進化。"
+    },
+    {
+      "icon": "database",
+      "title": "Refined Storage 數位儲存",
+      "description": "告別翻箱倒櫃的倉儲煩惱！透過磁碟機、無線網格與自動合成樣板，將整個基地的物流與產線納入高效的數位化管理網路。"
+    },
+    {
+      "icon": "coins",
+      "title": "松服經濟與平衡簽到",
+      "description": "以 Numismatics 機械幣為核心，支援央行綠寶石 100% 無損雙向換匯、自動販賣機與銀行卡收款；每日 Sakura 簽到發放 16s 交通補助，防通膨又好上手。"
+    },
+    {
+      "icon": "sparkles",
+      "title": "建築美學與完整繁體中文化",
+      "description": "收錄五月雨、Yuushya、Copycats+ 與精緻家具等裝飾模組，並自製包含 137 個命名空間、61,036 筆字串的繁體中文資源包，原生體驗無隔閡。"
+    }
+  ],
+  "guideCards": [
+    {
+      "icon": "compass",
+      "title": "新手入門指南",
+      "description": "第一次來到松服？從報到、領取每日簽到到選擇發展路線一次看懂",
+      "href": "newbie/"
+    },
+    {
+      "icon": "download",
+      "title": "整合包安裝與連線",
+      "description": "PrismLauncher + Packwiz 自動同步教學，以及浮動 IP 連線方式",
+      "href": "install/"
+    },
+    {
+      "icon": "layers",
+      "title": "伺服器特色系統",
+      "description": "列車語音報站、票務系統、松服經濟匯率與平衡簽到詳解",
+      "href": "features/"
+    },
+    {
+      "icon": "book",
+      "title": "完整任務書總覽",
+      "description": "一覽 20 章 284 個 FTB Quests 主線與選修章節依賴樹",
+      "href": "quests/"
+    },
+    {
+      "icon": "scale",
+      "title": "伺服器遊玩規則",
+      "description": "共同維護友善、穩定與公平的模組生存環境規範",
+      "href": "rules/"
+    },
+    {
+      "icon": "history",
+      "title": "版本更新日誌",
+      "description": "追蹤整合包版本紀錄、新增模組、任務調整與平衡改動",
+      "href": "changelog/"
+    }
+  ],
+  "gallery": [
+    {
+      "src": "assets/img/gallery-station.jpg",
+      "alt": "松鐵車站月台與機械列車",
+      "label": "松鐵車站月台"
+    },
+    {
+      "src": "assets/img/gallery-factory.jpg",
+      "alt": "Create 機械動力自動化工坊",
+      "label": "動力自動化工坊"
+    },
+    {
+      "src": "assets/img/gallery-town.jpg",
+      "alt": "松林山谷玩家城鎮建築",
+      "label": "松林山谷聚落"
+    }
+  ],
+  "quickLinks": [
+    {
+      "icon": "shield",
+      "theme": "rose",
+      "title": "查看所有規則",
+      "description": "遵守規範，共同維護良好環境",
+      "href": "rules/"
+    },
+    {
+      "icon": "book",
+      "theme": "amber",
+      "title": "探索完整任務書",
+      "description": "20 章 284 題主線與選修總覽",
+      "href": "quests/"
+    },
+    {
+      "icon": "history",
+      "theme": "brand",
+      "title": "最新更新日誌",
+      "description": "查看 v2.19 等最新改動公告",
+      "href": "changelog/"
+    }
+  ],
+  "sidebar": [
+    {
+      "type": "link",
+      "id": "newbie",
+      "label": "新手指南",
+      "href": "newbie/"
+    },
+    {
+      "type": "group",
+      "label": "加入與規範",
+      "defaultOpen": true,
+      "items": [
+        { "id": "install", "label": "整合包安裝與連線", "href": "install/" },
+        { "id": "rules", "label": "伺服器遊玩規則", "href": "rules/" }
+      ]
+    },
+    {
+      "type": "group",
+      "label": "玩法與系統",
+      "defaultOpen": true,
+      "items": [
+        { "id": "features", "label": "伺服器特色系統", "href": "features/" },
+        { "id": "quests", "label": "完整任務書總覽", "href": "quests/" },
+        { "id": "commands", "label": "常用指令與工具", "href": "commands/" }
+      ]
+    },
+    {
+      "type": "group",
+      "label": "公告與紀錄",
+      "defaultOpen": true,
+      "items": [
+        { "id": "changelog", "label": "版本更新日誌", "href": "changelog/" }
+      ]
+    }
+  ],
+  "pages": {
+    "newbie": {
+      "title": "新手指南",
+      "description": "松服新手入門教學：從登入報到、每日簽到、選擇任務路線到快速上手的完整指引。",
+      "file": "content/newbie.md",
+      "updatedAt": "2026-12-29"
+    },
+    "install": {
+      "title": "整合包安裝與連線教學",
+      "description": "松服M 2.19（Minecraft 1.21.1 / NeoForge）PrismLauncher + Packwiz 自動同步安裝與浮動 IP 連線說明。",
+      "file": "content/install.md",
+      "updatedAt": "2026-12-29"
+    },
+    "rules": {
+      "title": "伺服器遊玩規則",
+      "description": "松服玩家共同遵守的遊玩規範、建築與紅石效能準則、社群禮儀與違規處理說明。",
+      "file": "content/rules.md",
+      "updatedAt": "2026-12-29"
+    },
+    "features": {
+      "title": "伺服器特色系統",
+      "description": "深入了解松服的 Create 列車語音報站、VVVF 音效、票務與機械幣經濟、平衡簽到及繁體中文化。",
+      "file": "content/features.md",
+      "updatedAt": "2026-12-29"
+    },
+    "quests": {
+      "title": "完整任務書總覽",
+      "description": "松服M FTB Quests 共 20 章、284 個任務、568 項獎勵之主線與選修完整樹狀圖與章節一覽。",
+      "file": "content/quests.md",
+      "updatedAt": "2026-12-29"
+    },
+    "commands": {
+      "title": "常用指令與工具",
+      "description": "松服常用遊戲指令、FTB Teams 組隊、Create Station Voices 報站設定與常見疑難排解。",
+      "file": "content/commands.md",
+      "updatedAt": "2026-12-29"
+    },
+    "changelog": {
+      "title": "版本更新日誌",
+      "description": "松服M 歷代版本更新紀錄、模組異動、任務書擴充與平衡調整公告。",
+      "file": "content/changelog.md",
+      "updatedAt": "2026-12-29"
+    }
+  },
+  "footerLinks": [
+    { "label": "首頁", "href": "index.html" },
+    { "label": "新手指南", "href": "newbie/" },
+    { "label": "整合包安裝", "href": "install/" },
+    { "label": "伺服器特色", "href": "features/" },
+    { "label": "任務書", "href": "quests/" },
+    { "label": "遊玩規則", "href": "rules/" },
+    { "label": "更新日誌", "href": "changelog/" }
+  ]
+}
