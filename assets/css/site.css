@@ -1767,6 +1767,98 @@ button {
   cursor: zoom-in;
 }
 
+/* Collapsible <details> blocks (used for historical changelog versions) */
+.doc .doc-details {
+  margin: 0.75rem 0;
+  border: 1px solid var(--slate-200);
+  border-radius: var(--radius-md);
+  background: var(--slate-50);
+  overflow: hidden;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.doc .doc-details[open] {
+  background: var(--white);
+  border-color: var(--brand-300);
+  box-shadow: var(--shadow-sm);
+}
+
+.doc .doc-details > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.9rem 1.15rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--slate-800);
+  user-select: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.doc .doc-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.doc .doc-details > summary::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 2px solid var(--brand-500);
+  border-bottom: 2px solid var(--brand-500);
+  transform: rotate(-45deg);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.doc .doc-details[open] > summary {
+  background: var(--brand-50);
+  color: var(--brand-800);
+  border-bottom: 1px solid var(--brand-100);
+}
+
+.doc .doc-details[open] > summary::after {
+  transform: rotate(45deg);
+}
+
+.doc .doc-details > summary:hover {
+  background: var(--brand-50);
+  color: var(--brand-700);
+}
+
+.doc .doc-details-body {
+  padding: 1rem 1.25rem 1.15rem;
+}
+
+.doc .doc-details-body > :first-child {
+  margin-top: 0;
+}
+
+.doc .doc-details-body > :last-child {
+  margin-bottom: 0;
+}
+
+.doc .doc-details-body h3 {
+  margin: 1.35rem 0 0.55rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--slate-100);
+  font-size: 1.06rem;
+}
+
+.doc .doc-details-body h3:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.doc .doc-details-body h4 {
+  margin: 0.9rem 0 0.35rem;
+  font-size: 0.92rem;
+  color: var(--brand-600);
+}
+
 /* Prev / Next Pagination */
 .doc-pager {
   margin-top: 2.5rem;

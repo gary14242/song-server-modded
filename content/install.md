@@ -32,7 +32,7 @@
 
 ## 方法二：手動覆蓋整合包（3 步驟）
 
-若你從 Discord 取得的是完整整合包壓縮檔（例如 `松服M-2.19.zip`），只需依照以下 3 步安裝或更新：
+若你偏好手動下載完整整合包壓縮檔（目前最新為 `v2.19`，可至 [Google 雲端硬碟下載](https://drive.google.com/file/d/11URByvTbjJHeS6RZYUjL-_G1Dg-fNMet/view?usp=sharing)），只需依照以下 3 步安裝或更新（**更新前請先備份存檔**）：
 
 1. 在 PrismLauncher 對「松服M」實例按右鍵 → **Folder → Minecraft folder**（通常路徑為 `...\PrismLauncher\instances\松服M\minecraft`）。
 2. 將 `松服M-2.19.zip` 解壓縮到這個 `minecraft` 資料夾中，若出現重複檔案提示請選擇 **「覆蓋」**。

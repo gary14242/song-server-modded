@@ -537,6 +537,7 @@
             const raw = res.ok ? await res.text() : "";
             const plain = raw
               .replace(/```[\s\S]*?```/g, " ")
+              .replace(/<\/?(details|summary)[^>]*>/gi, " ")
               .replace(/\[!(NOTE|TIP|WARNING|IMPORTANT|CAUTION)\]/gi, " ")
               .replace(/!\[([^\]]*)\]\([^)]+\)/g, "$1")
               .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")

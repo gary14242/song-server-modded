@@ -114,6 +114,33 @@
         continue;
       }
 
+      // Collapsible <details> / <summary> block (standard GFM)
+      const detailsMatch = line.match(/^\s*<details(\s+open)?>\s*$/i);
+      if (detailsMatch) {
+        const isOpen = Boolean(detailsMatch[1]);
+        const innerLines = [];
+        let summaryText = "展開詳細內容";
+        i++;
+        while (i < lines.length && !/^\s*<\/details>\s*$/i.test(lines[i])) {
+          const sumMatch = lines[i].match(/^\s*<summary>(.*?)<\/summary>\s*$/i);
+          if (sumMatch && innerLines.length === 0) {
+            summaryText = sumMatch[1].trim();
+          } else {
+            innerLines.push(lines[i]);
+          }
+          i++;
+        }
+        i++; // skip </details>
+        const innerHtml = parseMarkdown(innerLines.join("\n")).html;
+        html.push(
+          `<details class="doc-details"${isOpen ? " open" : ""}>` +
+            `<summary>${renderInline(summaryText)}</summary>` +
+            `<div class="doc-details-body">${innerHtml}</div>` +
+          `</details>`
+        );
+        continue;
+      }
+
       // Headings
       const headingMatch = line.match(/^(#{1,4})\s+(.+?)\s*#*$/);
       if (headingMatch) {
@@ -214,7 +241,7 @@
       while (
         i < lines.length &&
         !/^\s*$/.test(lines[i]) &&
-        !/^(#{1,4}\s+|```|>|(\s*[-*_]\s*){3,}$|\s*([-*+]|\d+\.)\s+)/.test(lines[i]) &&
+        !/^(#{1,4}\s+|```|>|(\s*[-*_]\s*){3,}$|\s*([-*+]|\d+\.)\s+|\s*<details(\s+open)?>\s*$)/i.test(lines[i]) &&
         !(lines[i].includes("|") && i + 1 < lines.length && isTableDivider(lines[i + 1]))
       ) {
         paraLines.push(lines[i].trim());
